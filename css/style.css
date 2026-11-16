@@ -2,11 +2,25 @@ body{
     background-color: aliceblue; font-family:"Georgia"
 }
 h1{
-    color: brown;
+    color: rgb(19, 149, 95);
 }
 p{
     color: darkgoldenrod; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 ul{
     color: rgb(5, 84, 84); font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.definicion{
+    width: 1000px;
+    height: 50px;
+}
+.saludos{ 
+    width: 1000px;
+    height: 50px;
+}
+*{
+    font-family: "Noto Sans";
+    font-weight: 400px;
+    font-height: 100px;
+
 }
